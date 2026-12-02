@@ -5,3 +5,7 @@ __pycache__/
 .DS_Store
 outputs/
 
+# Only publish the Seyon teaching notebook.
+/notebooks/**/*.ipynb
+!/notebooks/01_delineate_seyon_catchment.ipynb
+
